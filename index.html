@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!--Boostrap link-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!--Style link-->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!--Navbar Section-->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <!--Logo-->
+      <img
+        src="./assets/logo/ema-high-resolution-logo-transparent.png"
+        alt="Hema Logo"
+        class="logo"
+      />
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-toggle="collapse"
+        data-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse ms-5" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item active">
+            <a class="nav-link" href="#"
+              >Usługi </a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">O nas</a>
+          </li>
+           <li class="nav-item">
+            <a class="nav-link" href="#">Kariera</a>
+          </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#">Wyceń transport</a>
+          </li>
+        
+        </ul>
+      </div>
+    </nav>
+    <!--Headline Carousel Section-->
+    <div id="myCarousel" class="carousel slide mb-6" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="0"
+          class=""
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+          class="active"
+          aria-current="true"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#myCarousel"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+          class=""
+        ></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item">
+          <!--First Picture Carousel-->
+          <img
+            src="./assets/ai generated/truck being loaded w.png"
+            alt=""
+            class="carouselItemsCustom"
+          />
+          <div class="container">
+            <div class="carousel-caption text-start">
+              <h1>
+                Dostarczamy Twoje towary szybko i bezpiecznie - na terenie całej
+                Europy
+              </h1>
+              <p class="opacity-75">
+                Specjalizujemy się w transporcie FTL - realizujemy przewozy
+                plandekowe oraz skrzyniowe na najwyższym poziomie.
+              </p>
+              <p>
+                <a class="btn btn-lg btn-primary" href="#">Sprawdź warunki współpracy</a>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item active">
+          <!--Second picture-->
+          <img
+            src="./assets/ai generated/smiling truck driver.png"
+            alt=""
+            class="carouselItemsCustom"
+          />
+          <div class="container">
+            <div class="carousel-caption">
+              <h1>
+                Szukasz pracy jako kierowca? Dołącz do nas - właśnie
+                rekrutujemy!
+              </h1>
+              <p>
+                Pracuj na korzystnych warunkach, w nowoczesnej flocie i
+                przyjaznej atmosferze! .
+              </p>
+              <p>
+                <a class="btn btn-lg btn-primary" href="#">Kliknij i sprawdź</a>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <!--Third picture-->
+          <img
+            src="./assets/ai generated/cargo boxes for tran.png"
+            alt=""
+            class="carouselItemsCustom"
+          />
+          <div class="container">
+            <div class="carousel-caption text-end">
+              <h1>Powierz nam swój ładunek - gwarantujemy pełne bezpieczeństwo transportu.
+</h1>
+              <p>
+            Dzięki wieloletniemu doświadczeniu naszego zespołu i nowoczesnej flocie, zawsze znajdziemy najlepsze rozwiązanie dopasowane do Twoich potrzeb.
+              </p>
+              <p>
+                <a class="btn btn-lg btn-primary" href="#">Napisz do nas</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#myCarousel"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#myCarousel"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+
+
+    <!--Estimate Price Section-->
+    <div class="container col-xxl-8 px-4 py-5">
+    <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+      <div class="col-12 col-sm-6 col-lg-6">
+        <img src="./assets/ai generated/price evaluation.png" class="d-block mx-lg-auto img-fluid roundedPic" alt="truck-image" width="500" height="500" loading="lazy">
+      </div>
+      <div class="col-lg-6">
+        <h1 class="display-5 fw-bold lh-1 mb-3">Dostarczamy ładunki dokładnie tam, gdzie ich potrzebujesz – szybko, sprawnie i bez komplikacji.
+
+</h1>
+        <p class="lead">Potrzebujesz jednorazowego transportu lub stałej współpracy w ramach FTL na terenie Europy? Jesteś we właściwym miejscu.
+Nasz zespół szybko i precyzyjnie przygotuje dla Ciebie indywidualną wycenę – nawet w kilka minut.
+Działamy sprawnie, elastycznie i zawsze z myślą o Twoich potrzebach logistycznych.
+Skontaktuj się z nami i przekonaj się, jak łatwo możemy zorganizować Twój transport.
+</p>
+        <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+          <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">Wyceń transport!</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!--services-section-->
+    <div class=" marketing mt-5 bg-light pt-5">
+      <!-- Three columns of text below the carousel -->
+      <div class="row">
+        <div class="col-lg-4">
+          <img
+            src="./assets/ai generated/generate small BLUE .png"
+            alt="blue-box"
+            class="smallBoxPic"
+          />
+          <h2 class="fw-normal mt-3">Lorem ipsum</h2>
+          <p>
+            Some representative placeholder content for the three columns of
+            text below the carousel. This is the first column.
+          </p>
+          <p><a class="btn btn-secondary" href="#">View details »</a></p>
+        </div>
+        <!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+            <img
+            src="./assets/ai generated/generate small RED.png"
+            alt="blue-box"
+            class="smallBoxPic"
+          />
+          </svg>
+          <h2 class="fw-normal mt-3">Lorem ipsum</h2>
+          <p>
+            Another exciting bit of representative placeholder content. This
+            time, we've moved on to the second column.
+          </p>
+          <p><a class="btn btn-secondary" href="#">View details »</a></p>
+        </div>
+        <!-- /.col-lg-4 -->
+        <div class="col-lg-4">
+            <img
+            src="./assets/ai generated/generate small WHITE.png"
+            alt="blue-box"
+            class="smallBoxPic"
+          />
+          <h2 class="fw-normal mt-3">Lorem ipsum</h2>
+          <p>
+            And lastly this, the third column of representative placeholder
+            content.
+          </p>
+          <p><a class="btn btn-secondary" href="#">View details »</a></p>
+        </div>
+        <!-- /.col-lg-4 -->
+      </div>
+      <!-- /.row -->
+
+    </div>
+<!--Footer-->
+<div class="container"> <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top"> <div class="col-md-4 d-flex align-items-center"> <a href="/" class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap"> <img src="./assets/logo/ema-high-resolution-logo-transparent.png" alt="logo-footer" class="logo"> </a> <span class="mb-3 mb-md-0 text-body-secondary">© 2025 </span> </div> <ul class="nav col-md-4 justify-content-end list-unstyled d-flex"> <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Instagram"><svg class="bi" width="24" height="24" aria-hidden="true"><use xlink:href="#instagram"></use></svg></a></li> <li class="ms-3"><a class="text-body-secondary" href="#" aria-label="Facebook"><svg class="bi" width="24" height="24"><use xlink:href="#facebook"></use></svg></a></li> </ul> </footer> </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
